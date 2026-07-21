@@ -51,14 +51,10 @@ A full-stack dashboard for civic problem reporting, tracking, and prioritization
 
 ---
 
-## 📊 GitHub Stats
+## 📊 LeetCode Stats
 
 <p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhisheksh8217&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
-  <br/><br/>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=Abhisheksh8217&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
-  <br/><br/>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Abhisheksh8217&theme=dark&hide_border=true" alt="GitHub Streak" />
+  <img align="center" src="https://leetcard.jacoblin.cool/Abhishek_s_h?theme=dark&font=Inter&ext=activity" alt="LeetCode Stats" />
 </p>
 
 ---
