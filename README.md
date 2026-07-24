@@ -1,11 +1,14 @@
 # Hi there, I'm Abhishek Someshwar Hiremath 👋
 
 <p align="center">
+  <a href="https://abhishek-portfolio-navy-seven.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-06b6d4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/abhishek-s-h"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/Abhishek_s_h/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="mailto:abhishekabhi3609@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://twitter.com/Abhishek821758"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
 </p>
+
+### 🎙️ Live Portfolio: [abhishek-portfolio-navy-seven.vercel.app](https://abhishek-portfolio-navy-seven.vercel.app/)
 
 ### 🚀 Full Stack Developer & AI/GenAI Engineer
 I am an aspiring Full Stack Developer pursuing a **Bachelor of Engineering in Computer Science & Engineering** at CMR Institute of Technology, Bengaluru (CGPA: 8.58, Class of 2027). I specialize in building intelligent applications using Large Language Models, custom RAG pipelines, and agentic workflows.
@@ -14,6 +17,7 @@ I am an aspiring Full Stack Developer pursuing a **Bachelor of Engineering in Co
 
 ## ⚡ Quick Overview
 
+- 🔗 **My Live Website**: Explore my work interactive showcase at [abhishek-portfolio-navy-seven.vercel.app](https://abhishek-portfolio-navy-seven.vercel.app/)
 - 🔭 **Current Focus**: Enhancing [ASTERIQ AI](https://github.com/Abhisheksh8217/asteriq-ai) — an AI-powered, company-specific conversational mock interview platform with native speech-to-speech.
 - 🧠 **AI & Automation Intern**: Recently worked at **Bharat Space Education Research Centre (BSERC), Delhi**, developing automated AI workflows using `n8n` and LangChain.
 - 🌱 **Learning & Researching**: Deep-diving into **LangGraph**, Distributed Systems, AWS Cloud Infrastructure, Docker containerization, and Apache Kafka.
